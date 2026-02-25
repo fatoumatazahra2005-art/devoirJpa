@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.gestion_panier.Controller.LignePanierController">
+   <children>
+      <Label layoutX="76.0" layoutY="63.0" text="Panier" />
+      <Label layoutX="76.0" layoutY="117.0" text="Produit" />
+      <ComboBox fx:id="cmbPanier" layoutX="150.0" layoutY="59.0" prefWidth="150.0" />
+      <ComboBox fx:id="cmbProduit" layoutX="150.0" layoutY="113.0" prefWidth="150.0" />
+      <TableView fx:id="tableLigne" layoutX="375.0" layoutY="81.0" prefHeight="200.0" prefWidth="200.0">
+        <columns>
+          <TableColumn fx:id="colNom" prefWidth="75.0" text="Nom Panier" />
+          <TableColumn fx:id="colLib" prefWidth="106.4000244140625" text="Libelle Produit" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
